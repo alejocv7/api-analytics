@@ -11,7 +11,7 @@ dependencies = [
     "slowapi>=0.1.9",
     "redis>=5.0.0",
     "pwdlib[argon2]>=0.3.0",
-    "pyjwt>=2.10.1",
+    "pyjwt>=2.15.0",
     "zxcvbn>=4.5.0",
     "types-zxcvbn>=4.5.0.20250809",
     "tenacity>=8.2.3",
@@ -27,7 +27,7 @@ dependencies = [
 [dependency-groups]
 dev = [
     "pytest-env>=1.2.0",
-    "pytest>=8.0.0",
+    "pytest>=9.0.3",
     "pytest-asyncio>=0.23.0",
     "pytest-cov>=4.0.0",
     "httpx>=0.26.0",
